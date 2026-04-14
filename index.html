@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Cadastro Aura</title>
+
+<style>
+    body {
+        font-family: Arial;
+        background: #f4f4f4;
+        padding: 20px;
+    }
+    .container {
+        background: white;
+        padding: 20px;
+        max-width: 400px;
+        margin: auto;
+        border-radius: 10px;
+    }
+    input {
+        width: 100%;
+        padding: 10px;
+        margin: 5px 0 15px;
+    }
+    button {
+        width: 100%;
+        padding: 10px;
+    }
+</style>
+
+<script>
+function somenteNumeros(e) {
+    e.value = e.value.replace(/[^0-9]/g, '');
+}
+
+function somenteLetras(e) {
+    e.value = e.value.replace(/[^a-zA-Z]/g, '');
+}
+</script>
+
+</head>
+<body>
+
+<div class="container">
+    <h2>Cadastro Aura+67</h2>
+    <form>
+
+        <label>Nome:</label>
+        <input type="text" required>
+
+        <label>Telefone:</label>
+        <input type="text" oninput="somenteNumeros(this)" required>
+
+        <label>CPF:</label>
+        <input type="text" maxlength="11" oninput="somenteNumeros(this)" placeholder números" required>
+
+        <label>CEP:</label>
+        <input type="text" maxlength="8" oninput="somenteNumeros(this)" required>
+
+        <label>Bairro:</label>
+        <input type="text" required>
+
+        <label>Rua:</label>
+        <input type="text" required>
+
+        <label>Cidade:</label>
+        <input type="text" required>
+
+        <label>UF:</label>
+        <input type="text" maxlength="2" oninput="somenteLetras(this)" required>
+
+        <label>Número:</label>
+        <input type="text" oninput="somenteNumeros(this)" required>
+
+        <label>Senha:</label>
+        <input type="password" minlength="6" required>
+
+        <button type="submit">Cadastrar</button>
+
+    </form>
+</div>
+
+</body>
+</html>
